@@ -7,7 +7,4 @@
     <a href="https://t.me/eaxander">
         <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
     </a>
-      <a href="mailto:ench3@ya.ru">
-        <img src="https://img.shields.io/badge/Gmail-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
 </div>
